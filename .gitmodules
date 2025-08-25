@@ -1,0 +1,9 @@
+[submodule "tools/herlesupreeth_docker_open5gs"]
+	path = tools/herlesupreeth_docker_open5gs
+	url = https://github.com/herlesupreeth/docker_open5gs
+[submodule "tools/pysim"]
+	path = tools/pysim
+	url = https://github.com/osmocom/pysim.git
+[submodule "tools/sysmo-usim-tool"]
+	path = tools/sysmo-usim-tool
+	url = https://github.com/sysmocom/sysmo-usim-tool.git
